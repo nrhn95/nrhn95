@@ -1,11 +1,9 @@
-name: Generate contribution snake
+name: Generate snake
 
 on:
   schedule:
-    - cron: "0 */12 * * *"   # every 12 hours
-  workflow_dispatch:          # lets you run it manually
-  push:
-    branches: [main]
+    - cron: "0 */12 * * *"
+  workflow_dispatch:
 
 permissions:
   contents: write
@@ -18,10 +16,10 @@ jobs:
       - name: Generate snake SVGs
         uses: Platane/snk/svg-only@v3
         with:
-          github_user_name: ${{ github.repository_owner }}
+          github_user_name: nrhn95
           outputs: |
-            dist/github-snake.svg?color_snake=#8B5CF6&color_dots=#EBEDF0,#B2F5F9,#66E3EC,#1FC8D6,#0891B2
-            dist/github-snake-dark.svg?palette=github-dark&color_snake=#00F0FF&color_dots=#161B22,#0E3B43,#0F6B73,#12A3A8,#00F0FF
+            dist/github-snake.svg
+            dist/github-snake-dark.svg?palette=github-dark
 
       - name: Push to the output branch
         uses: crazy-max/ghaction-github-pages@v3.1.0
