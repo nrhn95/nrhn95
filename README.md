@@ -297,7 +297,7 @@ Press <kbd>Ctrl</kbd> + <kbd>C</kbd> to exit, or just message me.
 ## 🤝 Let's connect
 
 <a href="https://nnourhan-portfolio.lovable.app"><img src="https://img.shields.io/badge/VISIT%20MY%20PORTFOLIO-00F0FF?style=for-the-badge&logo=googlechrome&logoColor=0D1117" /></a>
-<a href="https://www.linkedin.com/in/YOUR-LINKEDIN/"><img src="https://img.shields.io/badge/CONNECT%20ON%20LINKEDIN-8B5CF6?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+<a href="https://www.linkedin.com/in/nourhan-elsayed-73485b294/"><img src="https://img.shields.io/badge/CONNECT%20ON%20LINKEDIN-8B5CF6?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 <a href="https://github.com/nrhn95"><img src="https://img.shields.io/badge/FOLLOW%20ON%20GITHUB-34D399?style=for-the-badge&logo=github&logoColor=0D1117" /></a>
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:8B5CF6,100:00F0FF&height=120&section=footer&text=Thanks%20for%20visiting%20%E2%AD%90&fontSize=22&fontColor=0D1117&fontAlignY=65" alt="footer" />
