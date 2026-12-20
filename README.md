@@ -12,8 +12,8 @@
 <br>
 
 <a href="https://nnourhan-portfolio.lovable.app"><img src="https://img.shields.io/badge/PORTFOLIO-00F0FF?style=for-the-badge&logo=googlechrome&logoColor=0D1117" alt="Portfolio" /></a>
-<a href="https://www.linkedin.com/in/YOUR-LINKEDIN/"><img src="https://img.shields.io/badge/LINKEDIN-8B5CF6?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="mailto:YOUR-EMAIL@gmail.com"><img src="https://img.shields.io/badge/EMAIL-34D399?style=for-the-badge&logo=gmail&logoColor=0D1117" alt="Email" /></a>
+<a href="https://www.linkedin.com/in/nourhan-elsayed-73485b294/"><img src="https://img.shields.io/badge/LINKEDIN-8B5CF6?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="mailto:nourhanmohamed12380@gmail.com"><img src="https://img.shields.io/badge/EMAIL-34D399?style=for-the-badge&logo=gmail&logoColor=0D1117" alt="Email" /></a>
 <img src="https://komarev.com/ghpvc/?username=nrhn95&color=8B5CF6&style=for-the-badge&label=PROFILE+VIEWS" alt="views" />
 
 <br><br>
